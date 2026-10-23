@@ -1,0 +1,17 @@
+name: bittertas2r
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - pandas=3.0.6
+  - scipy=1.17.1
+  - scikit-learn=1.9.1
+  - rdkit=2026.03.1
+  - lightgbm=4.7.0
+  - xgboost=3.4.2
+  - matplotlib=3.11.2
+  - seaborn=0.13.2
+  - joblib=1.6.0

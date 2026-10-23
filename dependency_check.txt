@@ -1,0 +1,35 @@
+src/2.4_machine_learning/03_evaluate_all_classifiers.py:30:FEATURE_PATH = ROOT / "data/processed/tas2r_ml_features.csv"
+src/2.4_machine_learning/03_evaluate_all_classifiers.py:31:SPLIT_DIR = ROOT / "data/processed/frozen_splits"
+src/2.4_machine_learning/03_evaluate_all_classifiers.py:32:OUT_DIR = ROOT / "results/methods_2_4_reproduction"
+src/2.4_machine_learning/03_evaluate_all_classifiers.py:69:    ROOT / "scripts/2.3_physicochemical_descriptors/"
+src/2.4_machine_learning/03_evaluate_all_classifiers.py:93:    split = pd.read_csv(
+src/2.4_machine_learning/03_evaluate_all_classifiers.py:157:    features = pd.read_csv(FEATURE_PATH)
+src/2.5_receptor_panel/02_cv_receptor_importance.py:17:FEATURE_PATH = ROOT / "data/processed/tas2r_ml_features.csv"
+src/2.5_receptor_panel/02_cv_receptor_importance.py:19:    ROOT / "data/processed/frozen_splits/"
+src/2.5_receptor_panel/02_cv_receptor_importance.py:23:OUT_DIR = ROOT / "results/methods_2_5_reproduction"
+src/2.5_receptor_panel/02_cv_receptor_importance.py:36:    ROOT / "scripts/2.3_physicochemical_descriptors/"
+src/2.5_receptor_panel/02_cv_receptor_importance.py:50:    features = pd.read_csv(FEATURE_PATH)
+src/2.5_receptor_panel/02_cv_receptor_importance.py:51:    splits = pd.read_csv(SPLIT_PATH)
+src/2.5_receptor_panel/03_evaluate_all_panels.py:22:FEATURE_PATH = ROOT / "data/processed/tas2r_ml_features.csv"
+src/2.5_receptor_panel/03_evaluate_all_panels.py:23:SPLIT_DIR = ROOT / "data/processed/frozen_splits"
+src/2.5_receptor_panel/03_evaluate_all_panels.py:25:OUT_DIR = ROOT / "results/methods_2_5_reproduction"
+src/2.5_receptor_panel/03_evaluate_all_panels.py:42:    ROOT / "scripts/2.3_physicochemical_descriptors/"
+src/2.5_receptor_panel/03_evaluate_all_panels.py:192:    features = pd.read_csv(FEATURE_PATH)
+src/2.5_receptor_panel/03_evaluate_all_panels.py:216:            splits = pd.read_csv(split_path)
+src/2.5_receptor_panel/04_analyze_panel_stability.py:12:PANEL_DIR = ROOT / "results/methods_2_5_reproduction"
+src/2.5_receptor_panel/04_analyze_panel_stability.py:13:ML_DIR = ROOT / "results/methods_2_4_reproduction"
+src/2.5_receptor_panel/04_analyze_panel_stability.py:53:    panels = pd.read_csv(PANEL_FILE)
+src/2.5_receptor_panel/04_analyze_panel_stability.py:54:    selected = pd.read_csv(SELECTED_FILE)
+src/2.5_receptor_panel/04_analyze_panel_stability.py:55:    ml = pd.read_csv(ML_FILE)
+src/2.5_receptor_panel/04_analyze_panel_stability.py:385:    reduced_summary = pd.read_csv(
+src/2.5_receptor_panel/04_analyze_panel_stability.py:402:    physchem_summary = pd.read_csv(
+src/figures/plot_figure2.py:15:INPUT = ROOT / "results/methods_2_4_reproduction/all_classifiers_fixed.csv"
+src/figures/plot_figure2.py:16:OUT = ROOT / "results/figures"
+src/figures/plot_figure2.py:200:    df = pd.read_csv(INPUT)
+src/figures/plot_figure3.py:15:INPUT_DIR = ROOT / "results/methods_2_5_reproduction"
+src/figures/plot_figure3.py:16:OUT = ROOT / "results/figures"
+src/figures/plot_figure3.py:41:    importance = pd.read_csv(
+src/figures/plot_figure3.py:45:    frequency = pd.read_csv(
+src/figures/plot_figure4.py:14:INPUT = ROOT / "results/methods_2_5_reproduction/all_panel_metrics.csv"
+src/figures/plot_figure4.py:15:OUT = ROOT / "results/figures"
+src/figures/plot_figure4.py:74:    df = pd.read_csv(INPUT)
