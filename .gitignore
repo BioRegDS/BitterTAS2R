@@ -2,16 +2,25 @@
 __pycache__/
 *.pyc
 
-# Data
-data/raw/
-data/large/
+# Local research inputs and docking intermediates
+/data/raw/
+/data/large/
+/data/ligands/
+/data/processed/tas2r_ml_features.csv
+/data/processed/frozen_splits/frozen_split_0p?_seed*.csv
+/data/sample/sample_data.csv
+/references/
+/results/docking_full/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# OS
+# OS and editor
 .DS_Store
+*~
 
-# Environment
+# Local environments and credentials
 .env
-venv/*~
+.env.*
+.venv/
+/venv/

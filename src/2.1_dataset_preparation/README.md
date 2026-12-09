@@ -5,13 +5,13 @@ and cluster-disjoint data splitting.
 
 ## Execution
 
-Run the following commands from the project root:
+These commands document the upstream workflow. Run them from the project root of a separate working copy after supplying the original BitterSweet TSV files under `references/bittersweet/data/` and the study's `config/smiles_corrections.csv`. Supply the study’s original frozen split files locally for downstream model reproduction. The current repository version distributes their aggregate summary.
 
 ```bash
-python scripts/2.1_dataset_preparation/01_clean_dataset.py
-python scripts/2.1_dataset_preparation/02_analyze_butina.py
-python scripts/2.1_dataset_preparation/03_create_cluster_splits.py
-python scripts/2.1_dataset_preparation/04_finalize_splits.py
+python src/2.1_dataset_preparation/01_clean_dataset.py
+python src/2.1_dataset_preparation/02_analyze_butina.py
+python src/2.1_dataset_preparation/03_create_cluster_splits.py
+python src/2.1_dataset_preparation/04_finalize_splits.py
 ```
 
 ## Workflow

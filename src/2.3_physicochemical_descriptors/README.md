@@ -75,9 +75,7 @@ D represents the 25 receptor docking scores.
 
 The current implementation uses Ridge alpha = 10.0 by default.
 
-This alpha value is an explicit implementation setting.
-Its equivalence to the settings used in earlier archived
-`LinearResidual` evaluations has not yet been established.
+The archived [Methods 2.4 classifier run metadata](../../results/methods_2_4_reproduction/all_classifiers_fixed_metadata.json) and [Methods 2.5 panel run metadata](../../results/methods_2_5_reproduction/all_panel_metadata.json) both record `alpha = 10.0`.
 
 ## Prevention of data leakage
 
@@ -100,8 +98,7 @@ The module does not use bitterness labels when fitting Ridge.
 
 ### Feature table
 
-The feature table was independently recalculated and compared
-with the archived CSV.
+An earlier research-side check recalculated the feature table and compared it with the archived CSV. The inputs for that upstream calculation are held separately from this repository.
 
 - Compounds: 2,339
 - Physicochemical descriptors: 9
@@ -140,19 +137,14 @@ Three feature configurations can be compared:
 - LinearResidual: physicochemical descriptors plus residualized
   docking scores
 
-The precise feature configurations used in the archived
-classification results require verification.
+The downstream evaluator uses these three configurations on the fixed Butina splits.
 
 Model performance should be evaluated using identical
 train/validation/test splits across feature configurations.
 
 ## Remaining verification
 
-1. Reproduce archived classification metrics using the
-   current Ridge residualization implementation.
-2. Confirm the historical residualization algorithm and
-   hyperparameters, if the original code becomes available.
-3. Record exact software versions for the final environment.
+The exact historical RDKit version for descriptor generation is unconfirmed. See [software and analysis provenance](../../docs/software_versions.md) for the recorded software versions and the public environment.
 
 ## Dependencies
 

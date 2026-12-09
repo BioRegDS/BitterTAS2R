@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "thresholds": [
+    0.6,
+    0.7
+  ],
+  "ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "rdkit": "2026.09.1",
+  "method": "random-restart greedy whole-cluster allocation plus single-group local search",
+  "note": "Diagnostic splits only; do not select based on model performance"
+}

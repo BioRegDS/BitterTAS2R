@@ -1,0 +1,18 @@
+{
+  "input_rows": 2428,
+  "valid_before_corrections": 2406,
+  "approved_corrections_applied": 15,
+  "unresolved_smiles_rows": 7,
+  "conflicting_compounds_excluded": 2,
+  "clean_compounds": 2408,
+  "positive": 907,
+  "negative": 1501,
+  "rdkit_version": "2026.09.1",
+  "pandas_version": "3.0.6",
+  "python_version": "3.11.17",
+  "source_sha256": {
+    "references/bittersweet/data/bitter-train.tsv": "42ceef53b825d74763b1e9fb48b1409e14e2f4ed4cf2ec112bd3f3789867df05",
+    "references/bittersweet/data/bitter-test.tsv": "b8880db484cc3a92891ce29aa762748924119e1e3bdee78f4f221fb1a18ba7f9"
+  },
+  "corrections_sha256": "a809d1bae541c6525a4a70daa905353362ae4d21a02926cba44a434b5d76cb3b"
+}
